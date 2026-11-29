@@ -32,7 +32,7 @@ Desktop apps ·  · web projects
 | [ecommerce-platform](https://github.com/DumbDeV-cs/ecommerce-platform) | A nature-inspired Flutter Web store with a catalog, WhatsApp checkout, and an owner admin portal. <br> ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
 | [portfolio](https://github.com/DumbDeV-cs/portfolio) | My personal portfolio. |
 
-## Currently learning
+## Currently Learning
 
 ![Python learning](https://img.shields.io/badge/Python-learning-3776AB?style=flat-square&logo=python&logoColor=white)
 
