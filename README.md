@@ -36,7 +36,7 @@ Desktop apps ·  · web projects
 
 ![Python learning](https://img.shields.io/badge/Python-learning-3776AB?style=flat-square&logo=python&logoColor=white)
 
-## Contribution graph
+## Contribution Graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DumbDeV-cs/DumbDeV-cs/output/github-snake-dark.gif" />
